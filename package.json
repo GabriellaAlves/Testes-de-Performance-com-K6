@@ -1,0 +1,9 @@
+{
+  "name": "ecommerce-k6-performance-challenge",
+  "version": "1.0.0",
+  "description": "Desafio de Testes de Performance com K6 - E-commerce Performance Lab API",
+  "scripts": {
+    "test:run": "k6 run scenarios/ecommerce_performance.test.js",
+    "test:dashboard": "K6_WEB_DASHBOARD=true K6_WEB_DASHBOARD_EXPORT=reports/dashboard-report.html k6 run scenarios/ecommerce_performance.test.js"
+  }
+}
